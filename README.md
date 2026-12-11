@@ -6,10 +6,10 @@ markdown
 University students often face difficulties accessing and organizing course materials because files are shared across different platforms and communication channels.
 This makes it difficult to find updated materials and wastes time during studying.
 ## Proposed Solution
--upload and download course materials 
--organize materials by course and subject 
--share files between students and instructors 
--access materials from anywhere 
+- upload and download course materials 
+- organize materials by course and subject 
+- share files between students and instructors
+-  access materials from anywhere 
 
 ## Target Users
 University students and instructors.
