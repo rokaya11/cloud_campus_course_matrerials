@@ -12,9 +12,6 @@ A shared cloud space where students can access, upload, and organize course mate
 University students and instructors.
 
 ## Benefits
-- Easy access from anywhere
-- Always the latest version
 - Less time wasted searching for files
 - easier sharing of materials between instructors and students
-- Add reduced loss of important course materials
 - Improved the project benefits description 
