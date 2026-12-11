@@ -17,4 +17,4 @@ University students and instructors.
 ## Benefits
 - easy access to course materials from anywhere 
 - easier sharing of materials between instructors and students
-- reduced loss of importance course materials 
+- reduced risk of losing importance course materials 
