@@ -19,3 +19,4 @@ University students and instructors.
 - Easy access from anywhere
 - Always the latest version
 - Less time wasted searching for files
+- easier sharing of materials between instructors and students 
