@@ -2,15 +2,11 @@
 markdown
 # Shared Cloud Space for Course Materials
 
-## Problem
-Students receive course materials through many different channels
-(WhatsApp, email, Drive links), so files get lost or outdated.
-
-## Proposed Idea
-- A single cloud storage space for each course
-- Instructors upload slides and assignments in one place
-- Students access the latest version anytime
-- Files organised by week and subject
+## Problem Statement
+University students often face difficulties accessing and organizing course materials because files are shared across different platforms and communication channels.
+This makes it difficult to find updated materials and wastes time during studying.
+## Proposed Solution
+A shared cloud space where students can access, upload, and organize course materials in one place.
 
 ## Target Users
 University students and instructors.
